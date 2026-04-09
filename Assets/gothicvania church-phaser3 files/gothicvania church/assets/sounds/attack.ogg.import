@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://kaqtj0qs8oo5"
+path="res://.godot/imported/attack.ogg-de393fef2e813899c89ed407e4c2c6f4.oggvorbisstr"
+
+[deps]
+
+source_file="res://Assets/gothicvania church-phaser3 files/gothicvania church/assets/sounds/attack.ogg"
+dest_files=["res://.godot/imported/attack.ogg-de393fef2e813899c89ed407e4c2c6f4.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

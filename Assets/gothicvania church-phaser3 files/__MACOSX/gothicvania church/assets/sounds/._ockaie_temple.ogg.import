@@ -1,0 +1,18 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bqi5pbj7kesbn"
+valid=false
+
+[deps]
+
+source_file="res://Assets/gothicvania church-phaser3 files/__MACOSX/gothicvania church/assets/sounds/._ockaie_temple.ogg"
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

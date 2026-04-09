@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://i17h4mewqsko"
+path="res://.godot/imported/hurt.ogg-1e9031f02722252f05c1bc7eb12b08cb.oggvorbisstr"
+
+[deps]
+
+source_file="res://Assets/gothicvania church-phaser3 files/gothicvania church/assets/sounds/hurt.ogg"
+dest_files=["res://.godot/imported/hurt.ogg-1e9031f02722252f05c1bc7eb12b08cb.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
