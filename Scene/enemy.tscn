@@ -1,6 +1,4 @@
-[gd_scene load_steps=34 format=3 uid="uid://60uety18edo0"]
-
-[ext_resource type="Script" uid="uid://rkldfudhvprl" path="res://Script/enemy.gd" id="31"]
+[gd_scene format=3 uid="uid://60uety18edo0"]
 
 [ext_resource type="Texture2D" uid="uid://hi7lgfhpf6ju" path="res://Assets/imp_axe_demon/imp_axe_demon/imp_red/attack1_1.png" id="1_hti8k"]
 [ext_resource type="Texture2D" uid="uid://dw6x3gwqiy0l0" path="res://Assets/imp_axe_demon/imp_axe_demon/imp_red/attack1_2.png" id="2_44hyy"]
@@ -32,6 +30,7 @@
 [ext_resource type="Texture2D" uid="uid://ba5gch62bbb32" path="res://Assets/imp_axe_demon/imp_axe_demon/imp_red/walk_4.png" id="28_ptonk"]
 [ext_resource type="Texture2D" uid="uid://dkksbr3safkx5" path="res://Assets/imp_axe_demon/imp_axe_demon/imp_red/walk_5.png" id="29_k0grh"]
 [ext_resource type="Texture2D" uid="uid://ondu81wyi2m5" path="res://Assets/imp_axe_demon/imp_axe_demon/imp_red/walk_6.png" id="30_ha7dg"]
+[ext_resource type="Script" uid="uid://rkldfudhvprl" path="res://Script/enemy.gd" id="31"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_lgux2"]
 atlas = ExtResource("1_hti8k")
@@ -281,9 +280,10 @@ script = ExtResource("31")
 position = Vector2(-1, -22)
 scale = Vector2(0.84375, 1.1750001)
 sprite_frames = SubResource("SpriteFrames_c6x4r")
-animation = &"Walk"
+animation = &"Enemy attack 1"
 autoplay = "Run"
-frame_progress = 0.5929433
+frame = 5
+frame_progress = 1.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=560403056]
 position = Vector2(-1, -23)

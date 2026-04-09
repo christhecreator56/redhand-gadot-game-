@@ -292,12 +292,14 @@ size = Vector2(26, 53)
 script = ExtResource("1_2sw5t")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=490065447]
-position = Vector2(3.999998, -39)
+position = Vector2(5, -34)
 scale = Vector2(0.7119565, 0.6167883)
 sprite_frames = SubResource("SpriteFrames_r6jsd")
-animation = &"Idle"
+animation = &"Attack 1"
 autoplay = "Idle"
+frame = 3
+frame_progress = 1.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=872843551]
-position = Vector2(0, -26.5)
+position = Vector2(1, -26)
 shape = SubResource("RectangleShape2D_p6qlh")
